@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Local Supabase temp artifacts
+supabase/.branches/
+supabase/.temp/
+supabase/.env
+
+# Testing & coverage
+coverage/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

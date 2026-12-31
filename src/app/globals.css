@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/*
+ * TexNexa Light-First Industrial Design System Tokens
+ * Matches Master Prompt Section 5 palette & typography specifications.
+ */
+@theme inline {
+  --color-indigo-primary: #1E2A5A;
+  --color-indigo-primary-hover: #172149;
+  --color-teal-primary: #0F766E;
+  --color-teal-primary-hover: #0C625B;
+
+  --color-canvas: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F1F5F9;
+
+  --color-ink-primary: #0F172A;
+  --color-ink-secondary: #64748B;
+  --color-ink-tertiary: #94A3B8;
+
+  --color-border-default: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+
+  --color-status-success: #16A34A;
+  --color-status-warning: #D97706;
+  --color-status-critical: #DC2626;
+
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #F8FAFC;
+  color: #0F172A;
+  font-family: var(--font-inter), "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Tabular numerals for KPIs, timestamps, tables, and chart readouts */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle industrial focus ring matching primary indigo */
+*:focus-visible {
+  outline: 2px solid #1E2A5A;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
